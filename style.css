@@ -1,0 +1,18 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #111;
+}
+
+/* centres your canvas on the screen */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* removes default spacing issues */
+canvas {
+  display: block;
+}
